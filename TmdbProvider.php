@@ -175,7 +175,7 @@ final class TmdbProvider implements ProviderInterface, SearchInterface, LookupIn
         foreach (self::OFFERS as $key => $kind) {
             foreach ($where?->list($key) ?? [] as $service) {
                 if (null !== $name = $service->string('provider_name')) {
-                    $offers[] = new Offer($kind, $name, $country, $where?->string('link'), $this->image('logo', $service->string('logo_path')));
+                    $offers[] = new Offer($kind, $name, $country, $where->string('link'), $this->image('logo', $service->string('logo_path')));
                 }
             }
         }
