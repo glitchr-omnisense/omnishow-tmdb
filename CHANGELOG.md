@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-11-30
+
+### Fixed
+- A watch provider's link read without a nullsafe call on an answer that is there.
+
 ## [1.0.0] - 2026-11-13
 
 The first stable release.
